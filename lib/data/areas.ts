@@ -39,7 +39,7 @@ export const areas: Area[] = [
       {
         question: "How much does a short-let apartment in GRA cost per night?",
         answer:
-          "Short-let apartments in GRA, Port Harcourt range from ₦75,000 per night for a studio to ₦150,000 per night for a three-bedroom executive suite. Weekly and monthly rates offer further savings, and booking direct with Haven Shortlets avoids the 15–25% platform fees charged by Airbnb.",
+          "Short-let apartments in GRA, Port Harcourt range from ₦75,000 per night for a studio to ₦150,000 per night for a three-bedroom executive suite. Weekly and monthly rates offer further savings, and booking direct with Haven Shortlets avoids the platform fee of about 15% charged by Airbnb.",
       },
       {
         question: "Is GRA a safe area to stay in Port Harcourt?",

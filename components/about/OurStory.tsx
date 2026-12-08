@@ -21,7 +21,7 @@ const milestones = [
     year: "2024",
     title: "Direct Booking Platform",
     description:
-      "Launched our direct booking website so guests could save the 15-25% Airbnb service fee. Our guests keep that money. We keep the relationship.",
+      "Launched our direct booking website so guests could save the Airbnb service fee of about 15%. Our guests keep that money. We keep the relationship.",
   },
 ];
 

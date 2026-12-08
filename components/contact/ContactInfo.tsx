@@ -150,8 +150,8 @@ export default function ContactInfo() {
           Remember — Book Direct
         </h3>
         <p className="text-slate-600 text-sm leading-relaxed">
-          Booking directly through this site saves you the 15–25% Airbnb
-          service fee. Message us on WhatsApp and the saving is yours.
+          Booking directly through this site saves you the Airbnb service fee
+          of about 15%. Message us on WhatsApp and the saving is yours.
         </p>
       </div>
 

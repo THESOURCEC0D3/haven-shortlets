@@ -234,7 +234,7 @@ export default function ContactForm() {
             type="tel"
             value={formData.phone}
             onChange={handleInputChange}
-            placeholder="e.g. 0809 876 5432"
+            placeholder="e.g. 0806 542 9005"
             autoComplete="tel"
           />
         </div>

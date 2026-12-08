@@ -44,7 +44,7 @@ export const guides: Guide[] = [
       },
       {
         heading: "How much does it cost?",
-        body: "Expect ₦75,000 per night for a quality studio and ₦120,000–₦150,000 for a two- or three-bedroom executive suite. Weekly and monthly rates bring the per-night cost down significantly. Booking direct with an operator like Haven Shortlets avoids the 15–25% service fees Airbnb adds at checkout.",
+        body: "Expect ₦75,000 per night for a quality studio and ₦120,000–₦150,000 for a two- or three-bedroom executive suite. Weekly and monthly rates bring the per-night cost down significantly. Booking direct with an operator like Haven Shortlets avoids the service fee of about 15% that Airbnb adds at checkout.",
       },
       {
         heading: "What's nearby?",
@@ -140,7 +140,7 @@ export const guides: Guide[] = [
       {
         question: "How much should a Port Harcourt short-let cost per night?",
         answer:
-          "Expect ₦55,000–₦100,000 per night in Woji and ₦75,000–₦150,000 in GRA. Booking direct rather than through Airbnb avoids 15–25% in platform fees.",
+          "Expect ₦55,000–₦100,000 per night in Woji and ₦75,000–₦150,000 in GRA. Booking direct rather than through Airbnb avoids about 15% in platform fees.",
       },
     ],
   },

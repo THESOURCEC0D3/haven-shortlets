@@ -12,7 +12,7 @@
 // nothing breaks in dev or before the real domain is wired. Trailing slash is
 // stripped so `${siteUrl}/path` never produces a double slash.
 const rawUrl =
-  process.env.NEXT_PUBLIC_SITE_URL?.trim() || "https://havenshortlets.ng";
+  process.env.NEXT_PUBLIC_SITE_URL?.trim() || "https://haven-shortlets.vercel.app";
 
 export const siteUrl = rawUrl.replace(/\/$/, "");
 
@@ -23,7 +23,7 @@ export const siteConfig = {
   // Default site-wide title + description. Pages override these.
   title: "Haven Shortlets PH — Book Direct. Stay Better. Pay Less.",
   description:
-    "Premium short-let apartments in Port Harcourt. Book direct and save up to 25% compared to Airbnb. GRA and Woji locations. Instant WhatsApp confirmation.",
+    "Premium short-let apartments in Port Harcourt. Book direct and save about 15% compared to Airbnb. GRA and Woji locations. Instant WhatsApp confirmation.",
   locale: "en_NG",
 
   // NAP — keep identical to what is shown in the Footer and Contact page.
@@ -36,9 +36,9 @@ export const siteConfig = {
   // Approximate Port Harcourt GRA coordinates — used for LocalBusiness geo.
   geo: { latitude: 4.8156, longitude: 7.0498 },
 
-  phoneDisplay: "0809 876 5432",
-  phoneE164: "+2348098765432",
-  whatsapp: "2348098765432",
+  phoneDisplay: "0806 542 9005",
+  phoneE164: "+2348065429005",
+  whatsapp: "2348065429005",
   email: "bookings@havenshortlets.com",
 
   // The named human guests deal with. Referenced by the contact page, the

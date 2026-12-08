@@ -51,19 +51,22 @@ export interface Apartment {
 }
 
 /**
- * Airbnb's guest service fee, as a multiplier on the base rate.
+ * Airbnb's guest service fee, as a percentage of the base rate.
  *
- * 19% is the midpoint of the 14–16% guest service fee plus VAT that Nigerian
- * guests typically see at checkout, and it is the SAME figure quoted in the
- * homepage savings table's disclosed footnote. Keeping it here as one constant
- * means the comparison on a listing card can never disagree with the comparison
- * in the table — and a savings claim that contradicts itself across two pages
- * is worse than making no claim at all.
+ * "About 15%" is the single figure quoted everywhere on the site — copy, FAQs,
+ * metadata, and the homepage savings table's disclosed footnote. Keeping it here
+ * as one constant means the comparison on a listing card can never disagree with
+ * the comparison in the table — and a savings claim that contradicts itself
+ * across two pages is worse than making no claim at all.
  */
-export const AIRBNB_FEE_MULTIPLIER = 1.19;
+export const AIRBNB_FEE_PERCENT = 15;
+export const AIRBNB_FEE_MULTIPLIER = 1 + AIRBNB_FEE_PERCENT / 100;
 
-export const airbnbEquivalent = (pricePerNight: number): number =>
-  Math.round((pricePerNight * AIRBNB_FEE_MULTIPLIER) / 500) * 500;
+// Integer maths (× (100 + pct) / 100) rather than × 1.15, because 1.15 is not
+// exact in floating point and 75,000 × 1.15 lands on 86,249.999…, which would
+// round the wrong way at the ₦500 step.
+export const airbnbEquivalent = (price: number): number =>
+  Math.round((price * (100 + AIRBNB_FEE_PERCENT)) / 100 / 500) * 500;
 
 export const apartments: Apartment[] = [
   {

@@ -12,7 +12,7 @@ const steps = [
     icon: MessageCircle,
     title: "Browse & Choose",
     description:
-      "Browse our verified apartments, check real-time availability, and pick the one that suits your stay. Every apartment shows the actual photos, real amenities, and transparent pricing — no surprises.",
+      "Browse our verified apartments, check real-time availability, and pick the one that suits your stay. Every apartment lists its full amenities and transparent pricing — no surprises.",
   },
   {
     number: "02",

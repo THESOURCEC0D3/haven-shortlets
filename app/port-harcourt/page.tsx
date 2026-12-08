@@ -17,13 +17,13 @@ import { getAvailabilityStatuses } from "@/lib/availability";
 export const metadata = pageMetadata({
   title: "Short-Let Apartments in Port Harcourt",
   description:
-    "Premium short-let and serviced apartments in Port Harcourt — GRA and Woji. ₦55,000–₦150,000 per night with 24/7 power, Wi-Fi, and air conditioning. Book direct and save up to 25% vs Airbnb.",
+    "Premium short-let and serviced apartments in Port Harcourt — GRA and Woji. ₦55,000–₦150,000 per night with 24/7 power, Wi-Fi, and air conditioning. Book direct and save about 15% vs Airbnb.",
   path: "/port-harcourt",
 });
 
 // City-level direct-answer intro — the chunk an LLM can lift whole.
 const intro =
-  "Short-let apartments in Port Harcourt range from ₦55,000 to ₦150,000 per night. The two prime areas are GRA — the central, premium, highbrow choice — and Woji, the better-value corridor near Trans-Amadi. Every Haven Shortlets apartment includes 24/7 power, fast Wi-Fi, and air conditioning, and booking direct saves up to 25% versus Airbnb.";
+  "Short-let apartments in Port Harcourt range from ₦55,000 to ₦150,000 per night. The two prime areas are GRA — the central, premium, highbrow choice — and Woji, the better-value corridor near Trans-Amadi. Every Haven Shortlets apartment includes 24/7 power, fast Wi-Fi, and air conditioning, and booking direct saves about 15% versus Airbnb.";
 
 const faqs = [
   {
@@ -39,7 +39,7 @@ const faqs = [
   {
     question: "Is it cheaper to book direct than on Airbnb?",
     answer:
-      "Yes. Booking direct with Haven Shortlets avoids the 15–25% service fees Airbnb adds at checkout, so the same apartment costs you noticeably less.",
+      "Yes. Booking direct with Haven Shortlets avoids the service fee of about 15% that Airbnb adds at checkout, so the same apartment costs you noticeably less.",
   },
 ];
 

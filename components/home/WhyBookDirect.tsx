@@ -10,7 +10,7 @@ import {
   formatPrice,
   getApartmentBySlug,
   airbnbEquivalent,
-  AIRBNB_FEE_MULTIPLIER,
+  AIRBNB_FEE_PERCENT,
 } from "@/lib/data/apartments";
 
 /**
@@ -32,20 +32,27 @@ import {
  */
 const FLAGSHIP = getApartmentBySlug("executive-suite-gra")!;
 
+// The fee is applied to what the guest actually pays for that stay. The 7-night
+// row previously compared Airbnb's NIGHTLY price × 7 against the discounted
+// WEEKLY rate, which counted the weekly discount as "Airbnb's fee" and printed
+// a fee far above the footnote's figure.
 const savings = [1, 3, 7].map((nights) => {
   const direct =
     nights === 7 ? FLAGSHIP.pricePerWeek : FLAGSHIP.pricePerNight * nights;
   return {
     nights,
     direct,
-    airbnb: airbnbEquivalent(FLAGSHIP.pricePerNight) * nights,
+    airbnb:
+      nights === 7
+        ? airbnbEquivalent(FLAGSHIP.pricePerWeek)
+        : airbnbEquivalent(FLAGSHIP.pricePerNight) * nights,
   };
 });
 
 const weeklySaving =
-  airbnbEquivalent(FLAGSHIP.pricePerNight) * 7 - FLAGSHIP.pricePerWeek;
+  airbnbEquivalent(FLAGSHIP.pricePerWeek) - FLAGSHIP.pricePerWeek;
 
-const FEE_PERCENT = Math.round((AIRBNB_FEE_MULTIPLIER - 1) * 100);
+const FEE_PERCENT = AIRBNB_FEE_PERCENT;
 
 const reasons = [
   {
@@ -56,7 +63,7 @@ const reasons = [
       // It was the only sneering line on an otherwise composed site, and the
       // buyer here is a senior professional who wants a straight answer, not a
       // villain. The argument is stronger without the sneer.
-      "Airbnb charges guests a service fee of 14–16% on every booking. Book direct and that money stays with you instead.",
+      "Airbnb charges guests a service fee of about 15% on every booking. Book direct and that money stays with you instead.",
   },
   {
     icon: MessageCircle,
@@ -68,7 +75,7 @@ const reasons = [
     icon: CheckCircle,
     title: "What You See Is What You Get",
     description:
-      "Every photo on this site was taken in the actual apartment you will stay in. No stock images, no misleading angles, no bait-and-switch on arrival.",
+      "The apartment you book is the apartment you get. No last-minute swaps, no surprise downgrades, no bait-and-switch on arrival.",
   },
   {
     icon: Clock,
@@ -169,7 +176,7 @@ export default function WhyBookDirect() {
             {/* Footer */}
             <div className="p-5 bg-charcoal/5 border-t border-slate-200">
               <p className="text-xs text-slate-600 text-center">
-                Airbnb service fees estimated at {FEE_PERCENT}% of the base rate.
+                Airbnb service fees estimated at about {FEE_PERCENT}% of the base rate.
                 Actual platform fees vary.
               </p>
             </div>

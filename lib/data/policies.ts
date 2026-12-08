@@ -140,7 +140,7 @@ export function policyFaqs(minimumStayNights?: number) {
     },
     {
       question: "Are there any extra fees?",
-      answer: `No. ${paymentPolicy.noHiddenFees} Booking direct also avoids the 15–25% service fee Airbnb adds at checkout.`,
+      answer: `No. ${paymentPolicy.noHiddenFees} Booking direct also avoids the service fee of about 15% that Airbnb adds at checkout.`,
     },
     ...(minimumStayNights
       ? [

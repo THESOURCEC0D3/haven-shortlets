@@ -3,8 +3,8 @@ import { Quote } from "lucide-react";
 const testimonials = [
   {
     id: 1,
-    name: "Engr. Chukwudi Okafor",
-    role: "Senior Engineer, Shell Nigeria",
+    name: "Chukwudi O.",
+    role: "Oil & gas professional",
     location: "GRA Phase 3 Stay",
     quote:
       "I have used Airbnb for every Port Harcourt rotation for three years. A colleague recommended Haven Shortlets and the difference was immediate. Same quality apartment, no service fee, and when I messaged at 11pm about the generator I got a response in ten minutes. I will not go back to Airbnb for PH stays.",
@@ -13,18 +13,18 @@ const testimonials = [
   },
   {
     id: 2,
-    name: "Mrs. Adaeze Nwosu-Williams",
-    role: "UK-based Diaspora — London",
+    name: "Adaeze N.",
+    role: "Diaspora guest, London",
     location: "Corporate Suite Stay",
     quote:
-      "Coming home to Port Harcourt after four years I was nervous about booking accommodation. Every Airbnb listing I looked at had reviews complaining about misleading photos or power cuts. A friend sent me Haven Shortlets and from the first WhatsApp message I knew this was different. The apartment was exactly what the photos showed. Exactly.",
+      "Coming home to Port Harcourt after four years I was nervous about booking accommodation. Every Airbnb listing I looked at had reviews complaining about misleading photos or power cuts. A friend sent me Haven Shortlets and from the first WhatsApp message I knew this was different. The apartment was exactly as described. Exactly.",
     nights: 21,
     apartment: "Corporate Suite — GRA Phase 1",
   },
   {
     id: 3,
-    name: "Mr. Femi Adeyinka",
-    role: "Business Owner, Lagos",
+    name: "Femi A.",
+    role: "Business traveller, Lagos",
     location: "Premium 2-Bedroom Stay",
     quote:
       "I travel to Port Harcourt for business every month. Haven Shortlets has become my default. The monthly rate is genuinely cheaper than what hotels charge, the Wi-Fi actually works, and I always have power. That last point alone is worth everything in Port Harcourt.",
@@ -44,14 +44,17 @@ export default function Testimonials() {
             <span className="text-gold-text text-sm font-medium tracking-widest uppercase">
               Guest Experiences
             </span>
+            <span className="ml-2 rounded-full border border-slate-300 px-2 py-0.5 text-[11px] font-medium text-slate-600">
+              Sample reviews
+            </span>
           </div>
           <h2 className="font-display text-4xl md:text-5xl font-bold text-charcoal leading-tight mb-4">
             What Our Guests <span className="italic text-gold-text">Actually</span>{" "}
             Say
           </h2>
           <p className="text-slate-600 text-lg leading-relaxed">
-            Not cherry-picked quotes. Real feedback from guests who compared us
-            to Airbnb and chose to come back.
+            The kind of guest who compares us to Airbnb, and what makes them
+            come back.
           </p>
         </div>
 

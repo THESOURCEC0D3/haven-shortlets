@@ -19,7 +19,7 @@ const faqs = [
   {
     question: "How is booking direct cheaper than Airbnb?",
     answer:
-      "Booking direct with Haven Shortlets removes the 15–25% service fees Airbnb adds at checkout, so you pay less for the same apartment. Confirmation is by WhatsApp, usually within 30 minutes.",
+      "Booking direct with Haven Shortlets removes the service fee of about 15% that Airbnb adds at checkout, so you pay less for the same apartment. Confirmation is by WhatsApp, usually within 30 minutes.",
   },
   {
     question: "Do the apartments have 24/7 power?",

@@ -45,7 +45,7 @@ export default function Footer() {
             <BrandMark onDark className="mb-4" />
             <p className="text-slate-300 text-sm leading-relaxed mb-6">
               Port Harcourt&apos;s premium short-let apartments. Book direct and
-              save up to 25% compared to Airbnb. No platform fees. No hidden
+              save about 15% compared to Airbnb. No platform fees. No hidden
               charges.
             </p>
             <WhatsAppButton
@@ -156,7 +156,7 @@ export default function Footer() {
               </p>
               <div className="flex flex-col gap-1">
                 <span className="text-xs text-slate-300">
-                  ✓ Save up to 25% vs Airbnb
+                  ✓ Save about 15% vs Airbnb
                 </span>
                 <span className="text-xs text-slate-300">
                   ✓ Instant WhatsApp confirmation
@@ -174,9 +174,24 @@ export default function Footer() {
       {/* Bottom Bar */}
       <div className="border-t border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-slate-400 text-xs">
-            © {currentYear} {siteConfig.name}. All rights reserved.
-          </p>
+          <div className="text-center sm:text-left">
+            <p className="text-slate-400 text-xs">
+              © {currentYear} {siteConfig.name}. All rights reserved.
+            </p>
+            <p className="text-slate-400 text-xs mt-1">
+              A fictional brand built as a portfolio project. Designed and built
+              by{" "}
+              <a
+                href="https://jonathanprecious.com.ng"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline underline-offset-2 hover:text-white transition-colors"
+              >
+                Jonathan Precious
+              </a>
+              .
+            </p>
+          </div>
           <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs">
             {/* Legal pages. A site collecting name, phone and email needs a
                 privacy notice — Nigeria's NDPA 2023 applies, and diaspora

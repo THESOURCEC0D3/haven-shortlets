@@ -8,7 +8,7 @@ import { pageMetadata } from "@/lib/seo/metadata";
 export const metadata = pageMetadata({
   title: "About Us",
   description:
-    "Learn about Haven Shortlets PH — Port Harcourt's most trusted short-let operator. Premium apartments in GRA and Woji. Book direct and save up to 25% vs Airbnb.",
+    "Learn about Haven Shortlets PH — Port Harcourt's most trusted short-let operator. Premium apartments in GRA and Woji. Book direct and save about 15% vs Airbnb.",
   path: "/about",
 });
 

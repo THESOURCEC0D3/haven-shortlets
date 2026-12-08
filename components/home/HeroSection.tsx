@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import WhatsAppButton from "@/components/shared/WhatsAppButton";
 
 const trustPills = [
-  { icon: BadgePercent, text: "Save up to 25% vs Airbnb" },
+  { icon: BadgePercent, text: "Save about 15% vs Airbnb" },
   { icon: Zap, text: "Instant WhatsApp confirmation" },
   { icon: Shield, text: "Verified — no surprises" },
 ];

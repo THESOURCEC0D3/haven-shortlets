@@ -9,7 +9,7 @@ import { breadcrumbSchema, itemListSchema } from "@/lib/seo/structured-data";
 export const metadata = pageMetadata({
   title: "Our Apartments",
   description:
-    "Browse premium short-let apartments in Port Harcourt. GRA and Woji locations. All apartments include 24/7 power, Wi-Fi, and air conditioning. Book direct and save up to 25%.",
+    "Browse premium short-let apartments in Port Harcourt. GRA and Woji locations. All apartments include 24/7 power, Wi-Fi, and air conditioning. Book direct and save about 15%.",
   path: "/apartments",
 });
 

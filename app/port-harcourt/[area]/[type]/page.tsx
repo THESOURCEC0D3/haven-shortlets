@@ -76,7 +76,7 @@ export default async function AreaTypePage({ params }: TypePageProps) {
       question: `How much is a ${typeLabel.toLowerCase()} short-let in ${area.name}?`,
       answer: `${typeLabel} short-let apartments in ${area.name}, Port Harcourt start from ${formatPrice(
         minPrice,
-      )} per night, with weekly and monthly rates available. Booking direct avoids the 15–25% fees Airbnb charges.`,
+      )} per night, with weekly and monthly rates available. Booking direct avoids the fee of about 15% that Airbnb charges.`,
     },
     ...area.faqs.slice(0, 2),
   ];

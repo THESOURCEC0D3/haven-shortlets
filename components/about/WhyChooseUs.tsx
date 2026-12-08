@@ -20,7 +20,7 @@ import { CheckCircle, X } from "lucide-react";
  */
 const comparisons = [
   {
-    point: "Apartment exactly matches the photos",
+    point: "Apartment exactly as described",
     haven: true,
     others: false,
     note: null,

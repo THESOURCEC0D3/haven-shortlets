@@ -116,7 +116,10 @@ export default async function ApartmentPage({ params }: ApartmentPageProps) {
   const typeLabel = typeLabelFor(typeSlug);
   const highlights = highlightsFor(apartment.amenities);
   const airbnbPrice = airbnbEquivalent(apartment.pricePerNight);
-  const weeklySaving = airbnbPrice * 7 - apartment.pricePerWeek;
+  // Fee applied to the weekly rate the guest actually pays, not nightly × 7 —
+  // otherwise the weekly discount gets counted as "Airbnb's fee".
+  const weeklySaving =
+    airbnbEquivalent(apartment.pricePerWeek) - apartment.pricePerWeek;
 
   // Listing FAQs plus the shared policy FAQs. Both render as visible text AND
   // as FAQPage schema from the same source, so the two can never disagree —
